@@ -8,7 +8,7 @@ Mijn portfolio is gesplitst in verschillende onderdelen. Het eerste onderdeel zi
 ***
 
 # Leeruitkomsten: 
-- Problem definition / Concepting
+- [Problem definition / Concepting](https://github.com/GivanWiggers/WorkshopsSM4/wiki/Problem-definition---Concepting)
 - Mobile User Experience / Interaction Design
 - Mobile Software
 - Mobile Hardware
