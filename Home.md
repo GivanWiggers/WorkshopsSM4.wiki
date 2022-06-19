@@ -15,7 +15,7 @@ Mijn portfolio is gesplitst in verschillende onderdelen. Het eerste onderdeel zi
 - Professional Skills
 
 # Mijn producten:
-Op deze pagina's is omschreven wat dit project was en wat hier mijn bijdrage in is geweest.
+Op deze pagina's is omschreven wat dit project was, hoe we hierin tewerk zijn gegaan en wat hier mijn bijdrage in is geweest.
 - Floriade iOS
 - Android project
 - PWA project
