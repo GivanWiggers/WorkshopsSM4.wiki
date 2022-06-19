@@ -15,7 +15,7 @@ Mijn portfolio is gesplitst in verschillende onderdelen. Het eerste onderdeel zi
 - [Professional Skills](https://github.com/GivanWiggers/WorkshopsSM4/wiki/Professional-Skills)
 
 # Mijn producten:
-Op deze pagina's is omschreven wat dit project was, hoe we hierin tewerk zijn gegaan en wat hier mijn bijdrage in is geweest. Dit zijn de pagina's binnen de code, dus de documenten staan hierboven te beschikking op het moment dat hiernaar wordt verwezen in de tekst.
+Op deze pagina's is omschreven wat dit project was, hoe we hierin te werk zijn gegaan en wat hier mijn bijdrage in is geweest. Dit zijn de pagina's binnen de code (ReadME), dus de documenten staan hierboven ter beschikking op het moment dat hiernaar wordt verwezen in de tekst.
 ### [Floriade iOS](https://github.com/GivanWiggers/WorkshopsSM4/blob/main/FloriadeiOS)
 ### [Android project](https://github.com/GivanWiggers/WorkshopsSM4/tree/main/Android)
 ### [PWA project](https://github.com/GivanWiggers/WorkshopsSM4/tree/main/PWA)
