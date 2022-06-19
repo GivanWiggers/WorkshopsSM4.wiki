@@ -1,14 +1,22 @@
-Welcome to the WorkshopsSM4 wiki!
+Welkom op bij mijn portfolio!
 
-I've worked from my code by using the ReadMe's in a fashionable way.
-[Code ReadMe](https://github.com/GivanWiggers/WorkshopsSM4)
+In dit portfolio geef ik mijn semester smart mobile weer en laat ik zien wat ik allemaal heb gedaan. Hiermee laat ik ook zien hoe ik ben gegroeid tot een betere designer, maar ook heb geleerd om te werk te gaan om een echt product neer te zetten.
+
+Mijn portfolio is gesplitst in verschillende onderdelen. Het eerste onderdeel zijn alle leeruitkomsten en de producten waarmee ik deze leeruitkomsten heb aangetoond. Het tweede onderdeel zal verwijzen naar de verschillende projecten. Binnen deze verschillende projecten heb ook ook uitgelegd wat ik hier binnen heb gemaakt en gedaan.
+
 
 ***
 
-# Pressure Cooker: 
-Just for now the poster on the homepage:
-[Kick-off Poster](https://github.com/GivanWiggers/WorkshopsSM4/blob/main/Kick-off/PressureCookerPoster.pdf)
+# Leeruitkomsten: 
+- Problem definition / Concepting
+- Mobile User Experience / Interaction Design
+- Mobile Software
+- Mobile Hardware
+- Professional Skills
 
-To see the high definition one you have to open the file itself: [Poster.pptx](https://github.com/GivanWiggers/WorkshopsSM4/blob/main/Kick-off/PressureCookerPoster.pptx)
-
+# Mijn producten:
+Op deze pagina's is omschreven wat dit project was en wat hier mijn bijdrage in is geweest.
+- Floriade iOS
+- Android project
+- PWA project
 ***
