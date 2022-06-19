@@ -4,7 +4,7 @@ Voor verder info zie de [Android projecten](https://github.com/GivanWiggers/Work
 Binnen Android heb ik aan het begin half gewerkt tijdens het Floriade project. Dit gelijktijdige project was BeerBuddies. Hier zijn we vanaf gestapt nadat Floriade al onze tijd nodig had. En vervolgens zijn we een nieuw project begonnen genaamd Memories.
 
 ### Pressure Cooker
-[Pressure Cooker Designthinking](https://github.com/GivanWiggers/WorkshopsSM4/blob/main/Kick-off/Designthinking.pdf)
+[Pressure Cooker Designthinking](https://github.com/GivanWiggers/WorkshopsSM4/blob/main/Android/Kick-off/Designthinking.pdf)
 
 ### BeerBuddies
 - [Persona, Define en ideeën](https://github.com/GivanWiggers/WorkshopsSM4/blob/main/Android/BeerBuddies/IdeeProject.pdf)
